@@ -59,21 +59,7 @@ Transformative change and Innovations for Diverse beach Ecosystems and sustainab
 
 ## Events
 
-::::::::: grid
-::::: {.g-col-12 .g-col-md-6 .g-col-lg-4}
-:::: card
-[![](imgs/events-01.png){style="margin-bottom: 0;"}](https://www.instagram.com/sandybeachscience/)
-
-::: {style="padding-left: 15px; margin-top: 5px;"}
-### Ocypode October 2026 {.mt-0 .mb-1}
-
-Join the iNaturalist citizen science challenge to observe and upload observations of ghost crabs!
-
-[Follow on Instagram](https://www.instagram.com/sandybeachscience/){target="_blank"} and [iNaturalist](https://www.inaturalist.org/observations?created_d1=2026-10-01&created_d2=2026-10-31&subview=map&taxon_id=53738){target="_blank"}
-:::
-::::
-:::::
-
+:::::: grid
 ::::: {.g-col-12 .g-col-md-6 .g-col-lg-4}
 :::: card
 [![](imgs/isbs10logo_lr.png){style="margin-bottom: 0;"}](https://www.beachsymposium.org)
@@ -87,7 +73,7 @@ The 10th International Sandy Beach Symposium is coming to South Africa, 21-27 Ju
 :::
 ::::
 :::::
-:::::::::
+::::::
 
 ## Citizen science
 
